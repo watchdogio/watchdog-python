@@ -1,17 +1,15 @@
 # Watchdog for Python
 
-[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-python/releases/tag/v0.1.1)
+[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-python/releases/tag/v0.1.1) [![PyPI pending](https://img.shields.io/badge/PyPI-pending-966100)](#install)
 
 A typed, standard-library client for Python apps and command-line tools. The import name is `watchdog_client`.
 
 ## Install
 
-[Download the v0.1.1 source](https://github.com/watchdogio/watchdog-python/archive/refs/tags/v0.1.1.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-python/releases/tag/v0.1.1).
-
-Python 3.9+ with system CA certificates.
+Use Python 3.9+ with system CA certificates. Install the release wheel while PyPI publication is pending.
 
 ```sh
-python -m pip install watchdog-tracker
+python -m pip install https://github.com/watchdogio/watchdog-python/releases/download/v0.1.1/watchdog_tracker-0.1.1-py3-none-any.whl
 ```
 
 ## Record a view and an action
